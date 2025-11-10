@@ -1,0 +1,19 @@
+{
+  "name": "isw-proyecto",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de evaluaciones para los estudiantes de la carrera de Derecho",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Nelson",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
